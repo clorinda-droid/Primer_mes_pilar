@@ -4,8 +4,8 @@ const CONFIG = {
     title: 'Feliz Primer Mes de Enamorados',
     
     // Fechas
-    dateStart: '2026-07-12',
-    dateEnd: '2026-08-12',
+    dateStart: '2026-07-13',
+    dateEnd: '2026-08-13',
     
     // Texto de la carta (personaliza aquí)
     letterText: `⭐ PILAR ⭐
